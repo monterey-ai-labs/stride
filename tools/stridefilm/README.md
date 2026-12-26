@@ -16,10 +16,11 @@ Pico lasts 5.5 seconds. The two feet alternate support during the walk. The phon
 
 ## Rendering
 
-Run from the root of this repo on Apple Silicon with Blender 5.3, FFmpeg, Python, NumPy, SciPy and OpenCV. The two rigs aren’t in this repo. Export them from your own Blender models and place them in `.local/stridefilm/phone.glb` and `.local/stridefilm/pico.glb` before rendering. The GLBs contain the lock screen and both case modules, or Pico's eyes and articulated limbs.
+Run from the root of this repo on Apple Silicon with Blender 5.3, FFmpeg, Python, NumPy, SciPy and OpenCV. Both rigs are here as `phone.glb` and `pico.glb`. The GLBs contain the lock screen and both case modules, or Pico's eyes and articulated limbs.
 
 ```sh
 mkdir -p .local/stridefilm
+cp tools/stridefilm/*.glb .local/stridefilm/
 python3 tools/stridefilm/sets.py
 blender=/Applications/Blender.app/Contents/MacOS/Blender
 SHOT=a W=1280 SPP=7 FRAMES=1-84 "$blender" -b -P tools/stridefilm/film.py
