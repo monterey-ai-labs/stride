@@ -19,6 +19,7 @@ Plain JavaScript modules and three.js. No build step.
 | `studio.js` | lights, shadows, camera and buttons |
 | `cad/` | STEP and STL files, the parts list with prices, and engineering notes. Start with [cad/README.md](cad/README.md) |
 | `stride-*.webp` | pictures of the model, shown when a browser can’t do 3D |
+| `tools/stridefilm/` | the Blender scripts behind the Stride and Pico films. The two rigged models aren’t included |
 
 ## Sources
 
