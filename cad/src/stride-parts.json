@@ -1,0 +1,210 @@
+{
+  "parts": [
+    {
+      "item": "Phone shell",
+      "model": "PA12 shell, 1.4 mm back and soft corner pads",
+      "qty": 1,
+      "cents": 2600,
+      "grams": 24,
+      "source": null,
+      "section": "Case",
+      "estimate": true
+    },
+    {
+      "item": "Retaining frame",
+      "model": "Metal backing ring, corner captures and secondary strap",
+      "qty": 1,
+      "cents": 2200,
+      "grams": 17,
+      "source": null,
+      "section": "Case",
+      "estimate": true
+    },
+    {
+      "item": "Hip and knee servos",
+      "model": "KST X06 V6.0 · 6 V, two per leg",
+      "qty": 8,
+      "cents": 31992,
+      "grams": 48,
+      "source": "https://kstservos.com/collections/x-series/products/x06-v6-0-hv-micro-digital-metal-gear-glider-1-8kg-torque-servo-motor",
+      "section": "Legs",
+      "estimate": false
+    },
+    {
+      "item": "Walking controller",
+      "model": "Seeed Studio XIAO ESP32S3 · Bluetooth LE",
+      "qty": 1,
+      "cents": 749,
+      "grams": 3,
+      "source": "https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html",
+      "section": "Legs",
+      "estimate": true
+    },
+    {
+      "item": "Servo regulator",
+      "model": "Pololu D36V50F6 · 6 V, 5.5 A",
+      "qty": 1,
+      "cents": 4495,
+      "grams": 7,
+      "source": "https://www.pololu.com/product/4092",
+      "section": "Legs",
+      "estimate": false
+    },
+    {
+      "item": "Logic regulator",
+      "model": "Pololu D24V10F5 · 5 V, 1 A",
+      "qty": 1,
+      "cents": 1395,
+      "grams": 1,
+      "source": "https://www.pololu.com/product/2831",
+      "section": "Legs",
+      "estimate": false
+    },
+    {
+      "item": "Walking battery",
+      "model": "Liperior 2S · 300 mAh, 7.4 V, JST",
+      "qty": 1,
+      "cents": 799,
+      "grams": 18.7,
+      "source": "https://rcbattery.com/liperior-300mah-2s-65c-7-4v-lipo-battery-with-jst-plug.html",
+      "section": "Legs",
+      "estimate": false
+    },
+    {
+      "item": "Walking deck",
+      "model": "Nylon housing, battery cover and slide locks",
+      "qty": 1,
+      "cents": 3300,
+      "grams": 25,
+      "source": null,
+      "section": "Legs",
+      "estimate": true
+    },
+    {
+      "item": "Leg assemblies",
+      "model": "31 + 39 mm links, bearings, stops and silicone feet",
+      "qty": 4,
+      "cents": 4800,
+      "grams": 28,
+      "source": null,
+      "section": "Legs",
+      "estimate": true
+    },
+    {
+      "item": "Power and signal board",
+      "model": "Fused bus, signal buffer, cutout and loom",
+      "qty": 1,
+      "cents": 2400,
+      "grams": 16,
+      "source": null,
+      "section": "Legs",
+      "estimate": true
+    },
+    {
+      "item": "Stand locks",
+      "model": "Two locking braces and edge pads",
+      "qty": 1,
+      "cents": 900,
+      "grams": 6,
+      "source": null,
+      "section": "Legs",
+      "estimate": true
+    },
+    {
+      "item": "Brushless motors",
+      "model": "EMAX ECO II 2207 · 2400 KV, M5 shaft",
+      "qty": 4,
+      "cents": 8000,
+      "grams": 134,
+      "source": "https://shop.emaxmodel.com/collections/22xx/products/emax-eco-ii-series-2207-3-6s-1700kv-1900kv-2400kv-brushless-motor-for-rc-drone-fpv-racing",
+      "section": "Flight",
+      "estimate": false
+    },
+    {
+      "item": "Propeller set",
+      "model": "HQProp V1S 5×4.3×3 · 2 CW and 2 CCW",
+      "qty": 1,
+      "cents": 369,
+      "grams": 16,
+      "source": "https://speedyfpv.com/collections/propellers/products/hqprop-5x4-3x3-5043-5-inch-3-blade-propellers-set-2x-cw-2x-ccw-poly-carbonate?variant=44887816634582",
+      "section": "Flight",
+      "estimate": false
+    },
+    {
+      "item": "Flight battery",
+      "model": "Tattu FunFly 4S · 1300 mAh, 100C, XT60",
+      "qty": 1,
+      "cents": 1999,
+      "grams": 149,
+      "source": "https://www.northwesthobbies.com/products/tattu-funfly-4s-lipo-battery-100c-14-8v-1300mah-jst-xh-w-xt-60-connector",
+      "section": "Flight",
+      "estimate": false
+    },
+    {
+      "item": "Flight controller and ESC",
+      "model": "SpeedyBee F405 V4 + BLS 55 A 4-in-1",
+      "qty": 1,
+      "cents": 6599,
+      "grams": 34,
+      "source": "https://www.speedybee.com/speedybee-f405-v4-bls-55a-30x30-fc-esc-stack/",
+      "section": "Flight",
+      "estimate": false
+    },
+    {
+      "item": "Radio receiver",
+      "model": "RadioMaster RP1 V2 · ExpressLRS 2.4 GHz",
+      "qty": 1,
+      "cents": 1899,
+      "grams": 2.2,
+      "source": "https://radiomasterrc.com/products/rp1-expresslrs-2-4ghz-nano-receiver",
+      "section": "Flight",
+      "estimate": false
+    },
+    {
+      "item": "Carbon fiber booms",
+      "model": "4 mm DragonPlate blank for four slotted arms",
+      "qty": 1,
+      "cents": 3377,
+      "grams": 32,
+      "source": "https://dragonplate.com/economyplate-solid-carbon-fiber-sheet-5_32-x-6-x-6",
+      "section": "Flight",
+      "estimate": true
+    },
+    {
+      "item": "Folding joints",
+      "model": "Four locking hinges, motor plates and stops",
+      "qty": 4,
+      "cents": 6000,
+      "grams": 52,
+      "source": null,
+      "section": "Flight",
+      "estimate": true
+    },
+    {
+      "item": "Flight frame",
+      "model": "Center plates, stack mounts, battery cradle and skids",
+      "qty": 1,
+      "cents": 5200,
+      "grams": 57,
+      "source": null,
+      "section": "Flight",
+      "estimate": true
+    },
+    {
+      "item": "Flight harness",
+      "model": "Phase leads, XT60, capacitor, fasteners and safety tether",
+      "qty": 1,
+      "cents": 2800,
+      "grams": 40,
+      "source": null,
+      "section": "Flight",
+      "estimate": true
+    }
+  ],
+  "notes": [
+    "One case accepts either the walking deck or the flight frame. Remove the propellers by hand before folding the arms.",
+    "USD parts estimate for one prototype. The phone, tools, charger, pilot radio, labor, tax and shipping are extra. Each row covers the full quantity.",
+    "Custom parts are budget allowances. The controller and carbon sheet use listed prices and estimated installed weights. Confirm prices, lead times and fit before ordering.",
+    "Concept only. Walking, standing, flight and motor limits have not been tested. The flight frame needs a separate pilot and safety checks."
+  ]
+}

@@ -1,0 +1,21 @@
+Module,Item,Quantity,Specification,USD line total,Grams installed,Price basis,Source
+Case,Phone shell,1,"PA12 shell, 1.4 mm back and soft corner pads",26.00,24,Allowance,
+Case,Retaining frame,1,"Metal backing ring, corner captures and secondary strap",22.00,17,Allowance,
+Legs,Hip and knee servos,8,"KST X06 V6.0 · 6 V, two per leg",319.92,48,Listed,https://kstservos.com/collections/x-series/products/x06-v6-0-hv-micro-digital-metal-gear-glider-1-8kg-torque-servo-motor
+Legs,Walking controller,1,Seeed Studio XIAO ESP32S3 · Bluetooth LE,7.49,3,Allowance,https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html
+Legs,Servo regulator,1,"Pololu D36V50F6 · 6 V, 5.5 A",44.95,7,Listed,https://www.pololu.com/product/4092
+Legs,Logic regulator,1,"Pololu D24V10F5 · 5 V, 1 A",13.95,1,Listed,https://www.pololu.com/product/2831
+Legs,Walking battery,1,"Liperior 2S · 300 mAh, 7.4 V, JST",7.99,18.7,Listed,https://rcbattery.com/liperior-300mah-2s-65c-7-4v-lipo-battery-with-jst-plug.html
+Legs,Walking deck,1,"Nylon housing, battery cover and slide locks",33.00,25,Allowance,
+Legs,Leg assemblies,4,"31 + 39 mm links, bearings, stops and silicone feet",48.00,28,Allowance,
+Legs,Power and signal board,1,"Fused bus, signal buffer, cutout and loom",24.00,16,Allowance,
+Legs,Stand locks,1,Two locking braces and edge pads,9.00,6,Allowance,
+Flight,Brushless motors,4,"EMAX ECO II 2207 · 2400 KV, M5 shaft",80.00,134,Listed,https://shop.emaxmodel.com/collections/22xx/products/emax-eco-ii-series-2207-3-6s-1700kv-1900kv-2400kv-brushless-motor-for-rc-drone-fpv-racing
+Flight,Propeller set,1,HQProp V1S 5×4.3×3 · 2 CW and 2 CCW,3.69,16,Listed,https://speedyfpv.com/collections/propellers/products/hqprop-5x4-3x3-5043-5-inch-3-blade-propellers-set-2x-cw-2x-ccw-poly-carbonate?variant=44887816634582
+Flight,Flight battery,1,"Tattu FunFly 4S · 1300 mAh, 100C, XT60",19.99,149,Listed,https://www.northwesthobbies.com/products/tattu-funfly-4s-lipo-battery-100c-14-8v-1300mah-jst-xh-w-xt-60-connector
+Flight,Flight controller and ESC,1,SpeedyBee F405 V4 + BLS 55 A 4-in-1,65.99,34,Listed,https://www.speedybee.com/speedybee-f405-v4-bls-55a-30x30-fc-esc-stack/
+Flight,Radio receiver,1,RadioMaster RP1 V2 · ExpressLRS 2.4 GHz,18.99,2.2,Listed,https://radiomasterrc.com/products/rp1-expresslrs-2-4ghz-nano-receiver
+Flight,Carbon fiber booms,1,4 mm DragonPlate blank for four slotted arms,33.77,32,Allowance,https://dragonplate.com/economyplate-solid-carbon-fiber-sheet-5_32-x-6-x-6
+Flight,Folding joints,4,"Four locking hinges, motor plates and stops",60.00,52,Allowance,
+Flight,Flight frame,1,"Center plates, stack mounts, battery cradle and skids",52.00,57,Allowance,
+Flight,Flight harness,1,"Phase leads, XT60, capacitor, fasteners and safety tether",28.00,40,Allowance,
